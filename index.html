@@ -1,1 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jason Klein Liu</title>
+  <meta name="author" content="Jason Klein Liu" />
+  <meta name="description" content="Homepage of Jason Klein Liu — publications and projects in code LLMs and RLHF." />
 
+  <style>
+    :root{
+      --primary: #004F90; /* RGB(0,79,144) */
+      --text: #111827;
+      --muted: #6B7280;
+      --bg: #ffffff;
+      --card: #F8FAFC;
+      --border: #E5E7EB;
+      --shadow: 0 10px 25px rgba(0,0,0,.06);
+      --radius: 14px;
+      --maxw: 980px;
+    }
+    *{ box-sizing: border-box; }
+    body{
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    a{ color: var(--primary); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+
+    header{
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(0,79,144,.06), rgba(0,79,144,0));
+    }
+    .wrap{
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 18px;
+    }
+    .hero{
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .name{
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      margin: 0;
+    }
+    .tagline{
+      margin: 6px 0 0 0;
+      color: var(--muted);
+      font-size: 15.5px;
+      max-width: 64ch;
+    }
+    .links{
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 14px;
+    }
+    .chip{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.7);
+      border-radius: 999px;
+      box-shadow: 0 1px 0 rgba(0,0,0,.02);
+      font-size: 14px;
+      color: var(--text);
+    }
+    .chip strong{ color: var(--primary); font-weight: 700; }
+    .chip:hover{ border-color: rgba(0,79,144,.35); }
+
+    main{ padding: 18px 0 40px; }
+    section{ margin-top: 22px; }
+    h2{
+      font-size: 18px;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid rgba(0,79,144,.22);
+      color: #0b2b4a;
+      letter-spacing: .02em;
+      text-transform: none;
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .list{
+      display: grid;
+      gap: 12px;
+    }
+
+    .item-title{
+      font-weight: 750;
+      margin: 0;
+      font-size: 15.5px;
+    }
+    .meta{
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13.8px;
+    }
+    .venue{
+      margin-top: 8px;
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 13.8px;
+    }
+    .venue .where{
+      color: var(--text);
+      font-weight: 600;
+    }
+    .venue .link{
+      white-space: nowrap;
+      font-style: italic;
+    }
+
+    ul.bullets{
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+    ul.bullets li{
+      margin: 4px 0;
+      color: #111827;
+      font-size: 14px;
+    }
+
+    footer{
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .foot{
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .note{
+      margin: 0;
+    }
+
+    /* small helper for underline author */
+    .u{ text-decoration: underline; text-underline-offset: 2px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <h1 class="name">Jason Klein Liu</h1>
+          <p class="tagline">
+            Research on code large language models and RLHF. This page summarizes selected publications and projects.
+          </p>
+          <div class="links">
+            <!-- TODO: replace # with your real links -->
+            <a class="chip" href="#" aria-label="Email"><strong>✉</strong> Email</a>
+            <a class="chip" href="#" aria-label="Google Scholar"><strong>🎓</strong> Scholar</a>
+            <a class="chip" href="#" aria-label="GitHub"><strong>⌂</strong> GitHub</a>
+            <a class="chip" href="#" aria-label="CV PDF"><strong>⬇</strong> CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <div class="list">
+        <div class="card">
+          <p class="item-title">OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models.</p>
+          <p class="meta">
+            Siming Huang, Tianhao Cheng, <span class="u">Jason Klein Liu</span>, Jiaran Hao, Jie Fu, Qian Liu, Zili Wang.
+          </p>
+          <div class="venue">
+            <span class="where">ACL 2025</span>
+            <a class="link" href="https://arxiv.org/abs/2411.04905" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="item-title">AdaptiveStep: Automatically Dividing Reasoning Step through Model Confidence.</p>
+          <p class="meta">
+            Yuliang Liu, Junjie Lu, Zhaoling Chen, Chaofeng Qu, <span class="u">Jason Klein Liu</span>, Chuheng Zhang, Wei Shen, Zhouhan Lin.
+          </p>
+          <div class="venue">
+            <span class="where">ICML 2025</span>
+            <a class="link" href="https://arxiv.org/abs/2502.13943" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="item-title">Reinforce++: An Efficient RLHF Algorithm with Robustness to Both Prompt and Reward.</p>
+          <p class="meta">
+            Jian Hu, <span class="u">Jason Klein Liu</span>, Wei Shen.
+          </p>
+          <div class="venue">
+            <span class="where">Under review</span>
+            <a class="link" href="https://arxiv.org/abs/2501.03262" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="item-title">Rethinking KL Regularization in RLHF: From Value Estimation to Gradient Optimization.</p>
+          <p class="meta">
+            KeZhao Liu<sup>†</sup>, <span class="u">Jason Klein Liu<sup>†</sup></span>, YiMing Liu.
+          </p>
+          <div class="venue">
+            <span class="where">Under review</span>
+            <a class="link" href="https://arxiv.org/abs/2510.01555" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="item-title">LeetCodeDataset: A Temporal Dataset for Robust Evaluation and Efficient Training of Code LLMs.</p>
+          <p class="meta">
+            Yunhui Xia, Wei Shen, Yan Wang, <span class="u">Jason Klein Liu</span>, Huifeng Sun, Siyue Wu, Jian Hu, Xiaolong Xu.
+          </p>
+          <div class="venue">
+            <span class="where">Under review</span>
+            <a class="link" href="https://arxiv.org/abs/2504.14655" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="item-title">OpenRLHF: A Ray-based Easy-to-use, Scalable and High-performance RLHF Framework.</p>
+          <p class="meta">
+            Jian Hu, Xibin Wu, Wei Shen, <span class="u">Jason Klein Liu</span>, Weixun Wang, Songlin Jiang, Haoran Wang, Hao Chen, Bin Chen, Wenkai Fang, Xianyu, Yu Cao, Haotian Xu, Yiming Liu.
+          </p>
+          <div class="venue">
+            <span class="where">Under review</span>
+            <a class="link" href="https://arxiv.org/abs/2405.11143" target="_blank" rel="noopener">Arxiv Preprint ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="list">
+        <div class="card">
+          <div class="venue" style="margin-top:0">
+            <span class="where">OpenCoder-LLM</span>
+            <a class="link" href="https://opencoder-llm.github.io/" target="_blank" rel="noopener">Project page ↗</a>
+          </div>
+          <ul class="bullets">
+            <li>An open and reproducible code LLM family that matches the performance of top-tier code LLMs.</li>
+            <li>Reproducible training data and detailed training protocols.</li>
+            <li>Core developer: data pipeline, model evaluation.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="venue" style="margin-top:0">
+            <span class="where">INF-o1: π₀</span>
+            <a class="link" href="https://inftech-pi-zero.github.io/" target="_blank" rel="noopener">Project page ↗</a>
+          </div>
+          <ul class="bullets">
+            <li>Initiate the journey to the infinity of LLM reasoning.</li>
+            <li>Provide a solid starting point for developing a robust policy for subsequent RL.</li>
+            <li>Designed a data pipeline for NLP2SQL: synthesis, filtering, augmentation.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="venue" style="margin-top:0">
+            <span class="where">INF-RL-Coder-32B</span>
+            <a class="link" href="https://huggingface.co/infly/inf-rl-qwen-coder-32b-2746" target="_blank" rel="noopener">Hugging Face ↗</a>
+          </div>
+          <ul class="bullets">
+            <li>Ranked <strong>#1</strong> among open-source models on BIRD single-model leaderboard.</li>
+            <li>Explored rejection sampling fine-tuning based on in-context distillation.</li>
+            <li>Used reinforcement learning to improve selecting appropriate CoT paths.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="venue" style="margin-top:0">
+            <span class="where">LeetCodeDataset</span>
+            <a class="link" href="https://github.com/newfacade/LeetCodeDataset" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <ul class="bullets">
+            <li>Dataset of algorithmic problems suitable for LLM training and evaluation.</li>
+            <li>Comprising Python LeetCode problems for training/evaluating large language models.</li>
+            <li>Core developer: data pipeline.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="venue" style="margin-top:0">
+            <span class="where">OpenRLHF</span>
+            <a class="link" href="https://github.com/OpenRLHF/OpenRLHF" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <ul class="bullets">
+            <li>High-performance RLHF framework built on Ray, DeepSpeed, and HF Transformers.</li>
+            <li>Participating in framework design and community discussions.</li>
+            <li>Contributions: Reference Offload, GRPO, KL estimator.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <p class="note">© <span id="y"></span> Jason Klein Liu</p>
+        <p class="note">Last updated: <span id="d"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const now = new Date();
+    document.getElementById("y").textContent = String(now.getFullYear());
+    document.getElementById("d").textContent = now.toISOString().slice(0,10);
+  </script>
+</body>
+</html>
